@@ -44,4 +44,5 @@
 
 [Siguiente](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki/Productos-y-Servicios-en-la-Nube) -- [Atrás](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki)
 
+[Atrás](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki/La-nube)
 
