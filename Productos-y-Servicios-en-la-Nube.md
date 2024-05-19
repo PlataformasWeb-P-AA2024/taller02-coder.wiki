@@ -184,8 +184,9 @@
 
 # Bibliografía
 
-https://aws.amazon.com/es/Links to an external site.](https://aws.amazon.com/es/
-https://cloud.google.com/Links to an external site.](https://cloud.google.com/
-https://www.ibm.com/cloudLinks to an external site.](https://www.ibm.com/cloud
+* https://aws.amazon.com/es/
+* https://cloud.google.com/
+* https://www.ibm.com/cloud
+
 
 
