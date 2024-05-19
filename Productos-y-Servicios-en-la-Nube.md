@@ -187,6 +187,10 @@
 * https://aws.amazon.com/es/
 * https://cloud.google.com/
 * https://www.ibm.com/cloud
+* https://www.starkcloud.com/starkcloud-blog/cloud/que-son-los-servicios-en-la-nube
+* https://www.ninjaone.com/es/blog/ventajas-de-los-servicios-en-la-nube/
+* https://www.stackscale.com/es/blog/modelos-de-servicio-cloud/
+* https://www.cloudflare.com/es-es/learning/cloud/what-is-the-cloud/
 
 
 
