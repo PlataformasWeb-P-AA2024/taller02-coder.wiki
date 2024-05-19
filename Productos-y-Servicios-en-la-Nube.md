@@ -178,4 +178,14 @@
    - Almacenamiento y recuperación de datos en caché.
    - Escalabilidad y alta velocidad.
 
+# Conclusiones
+
+> En la era digital actual, empresas de renombre mundial como Amazon Web Services (AWS), Google Cloud e IBM Cloud han desarrollado una diversa gama de productos y servicios en el ámbito de la computación en la nube. Estos servicios permiten tanto a pequeñas como a grandes empresas desarrollarse en el ámbito empresarial y tecnológico sin la preocupación de invertir en costosa infraestructura física. Gracias a los servicios en la nube, las empresas pueden reducir significativamente sus costos operativos, ya que no necesitan actualizar constantemente su tecnología. Esta flexibilidad y escalabilidad facilitan la innovación y el crecimiento, permitiendo a las organizaciones concentrarse en su negocio principal en lugar de gestionar y mantener infraestructuras complejas.
+
+# Bibliografía
+
+https://aws.amazon.com/es/Links to an external site.](https://aws.amazon.com/es/
+https://cloud.google.com/Links to an external site.](https://cloud.google.com/
+https://www.ibm.com/cloudLinks to an external site.](https://www.ibm.com/cloud
+
 
