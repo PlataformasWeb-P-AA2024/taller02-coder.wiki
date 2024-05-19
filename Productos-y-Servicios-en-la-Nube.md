@@ -192,5 +192,5 @@
 * https://www.stackscale.com/es/blog/modelos-de-servicio-cloud/
 * https://www.cloudflare.com/es-es/learning/cloud/what-is-the-cloud/
 
-
+[Atrás](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki/La-nube)
 
