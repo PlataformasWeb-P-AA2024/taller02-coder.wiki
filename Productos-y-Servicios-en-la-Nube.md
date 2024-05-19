@@ -112,4 +112,59 @@
 > Google Cloud se destaca por su enfoque en la inteligencia artificial y el aprendizaje automático, aprovechando la vasta experiencia de Google en estos campos. Ofrece una amplia gama de servicios de cómputo, almacenamiento y bases de datos, así como herramientas avanzadas de análisis de datos. La infraestructura global de Google Cloud, respaldada por la red de Google, proporciona un rendimiento rápido y confiable para aplicaciones y servicios. Además, Google Cloud se distingue por su enfoque en la sostenibilidad y la eficiencia energética, lo que puede ser un factor importante para las empresas que priorizan la responsabilidad ambiental.
 
 
+## Computación
+
+1. **Compute Engine:**
+   *Tipo: Infraestructura como Servicio (IaaS).
+   - Proporciona máquinas virtuales escalables para cualquier tipo de carga de trabajo.
+   - Creación y ejecución sencilla de máquinas virtuales en una infraestructura en la nube fiable y de alto rendimiento.
+   - Ofrece tipos de máquinas predefinidas o personalizadas para servidores web, bases de datos, IA y más.
+
+2. **Cloud Run:**
+   *Tipo: Plataforma de hosting de contenedores sin servidor.
+   - Despliegue de aplicaciones en contenedores sin preocuparse por la infraestructura.
+   - Ejecución de servicios de frontend y backend, tareas por lotes, sitios web y aplicaciones.
+   - Proporciona 2 millones de solicitudes al mes gratis.
+
+3. **Google Kubernetes Engine (GKE):**
+   *Tipo: Orquestación de contenedores.
+   - Gestión de aplicaciones en contenedores utilizando Kubernetes.
+   - Opción de poner los contenedores en modo Autopilot para ejecutar cargas de trabajo empresariales a escala.
+   - Ofrece un clúster de zona o de Autopilot gratis al mes.
+
+## Almacenamiento
+
+1. **Cloud Storage:**
+   *Tipo: Almacenamiento de objetos seguro, duradero y escalable.
+
+2. **Cloud CDN:**
+   *Tipo: Red de distribución de contenido.
+   - Mejora la velocidad de carga de sitios web y aplicaciones multimedia.
+   - Utiliza la misma red que sirve a 2000 millones de usuarios de Google.
+
+## Bases de Datos
+
+1. **BigQuery:**
+   *Tipo: Plataforma de analíticas de datos totalmente gestionada y preparada para la IA.
+   - Almacena 10 GiB de datos y ejecuta hasta 1 TiB de consultas gratis al mes.
+   - Plataforma de datos unificada para conectar todos tus datos y activarlos con IA.
+
+2. **Cloud SQL:**
+   *Tipo: Servicio totalmente gestionado de bases de datos relacionales MySQL, PostgreSQL y SQL Server.
+   - Fácil de usar y ofrece motores de base de datos populares.
+   - Alto rendimiento con opciones rentables para cada presupuesto.
+
+3. **Looker:**
+   *Tipo: Plataforma de Business Intelligence (BI).
+   - Analiza datos gobernados, proporciona estadísticas empresariales y crea aplicaciones basadas en IA.
+   - Plataforma basada en APIs con inteligencia empresarial componible.
+   - Analíticas basadas en IA para empresas con datos gobernados y modelizados.
+
+4. **Apigee:**
+   *Tipo: Gestión de APIs.
+   - Gestiona APIs con escalabilidad, seguridad y rendimiento inigualables.
+   - Controles automatizados basados en la IA y el aprendizaje automático para crear y proteger APIs.
+   - Compatibilidad con estilos de arquitectura REST, JDBC, GraphQL o gRPC.
+
+
 
