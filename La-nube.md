@@ -42,5 +42,6 @@
 
 > Una vez que hemos aclarado a qué nos referimos cuando hablamos de la nube en el ámbito tecnológico, podemos proceder a detallar los tipos, características y productos de los servicios en la nube que ofrecen las principales empresas del sector. A nivel global, tres compañías líderes en estas tecnologías son Amazon (AWS), Google (Google Cloud) e IBM (IBM Cloud).
 
-[Siguiente](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki/Productos-y-Servicios-en-la-Nube)
+[Siguiente](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki/Productos-y-Servicios-en-la-Nube) -- [Atrás](https://github.com/PlataformasWeb-P-AA2024/taller02-coder/wiki)
+
 
