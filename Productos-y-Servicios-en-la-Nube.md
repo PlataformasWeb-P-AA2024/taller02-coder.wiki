@@ -1,5 +1,5 @@
 ![](https://raw.githubusercontent.com/PlataformasWeb-P-AA2024/taller02-coder/main/img/joel-filipe-VuwAfoHpxgs-unsplash.jpg)
-## Antes de detallar los servicios que ofrecen estas empresas en la nube, es fundamental comprender algunos conceptos básicos para entender mejor el mundo de iCloud y cómo puede mejorar nuestra experiencia digital.
+### Antes de detallar los servicios que ofrecen estas empresas en la nube, es fundamental comprender algunos conceptos básicos para entender mejor el mundo del iCloud y cómo puede mejorar nuestra experiencia digital.
 
 ## ¿Qué es la nube?
 
@@ -13,3 +13,13 @@
 * **Facilitación del trabajo colaborativo:** La nube permite compartir y colaborar en documentos y proyectos de manera eficiente, incluso si los equipos están distribuidos geográficamente.
 * **Aumento en la seguridad de la información:** Los proveedores de servicios en la nube implementan medidas de seguridad avanzadas para proteger los datos de los usuarios.
 * **Incremento del rendimiento del personal:** Las aplicaciones en la nube suelen ser fáciles de adoptar y usar, lo que mejora la productividad del personal.
+
+## Modelos de servicio en la nube
+
+![](https://raw.githubusercontent.com/PlataformasWeb-P-AA2024/taller02-coder/main/img/modelos-servicios-cloud.jpg)
+
+* **IaaS (Infraestructura como Servicio):** Ofrece recursos informáticos (servidores, almacenamiento, redes) a través de Internet. Los usuarios pueden aprovisionar y gestionar estos recursos según sus necesidades.
+* **PaaS (Plataforma como Servicio):** Proporciona una plataforma completa para desarrollar, ejecutar y gestionar aplicaciones sin preocuparse por la infraestructura subyacente.
+* **SaaS (Software como Servicio):** Permite acceder a aplicaciones de software a través de Internet sin necesidad de instalar ni mantener nada localmente.
+
+
