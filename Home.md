@@ -1,4 +1,4 @@
-# Creación de una wiki sobre los tipos, características y productos de servicios en la nube que ofrecen las siguientes empresas:
+# Acá encontrara sobre los tipos, características y productos de servicios en la nube que ofrecen las siguientes empresas:
 
 * Amazon - [https://aws.amazon.com/es/Links to an external site.](https://aws.amazon.com/es/)
 * Google - [https://cloud.google.com/Links to an external site.](https://cloud.google.com/)
